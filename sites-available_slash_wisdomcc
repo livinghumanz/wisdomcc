@@ -1,6 +1,6 @@
 server {
     listen 80;
-    server_name wisdomcc.in www.wisdomcc.in 18.223.210.148;
+    server_name wisdomcc.in www.wisdomcc.in 3.137.219.31;
 
     # Student photos and timetables are uploaded through the admin portal; without
     # this block they 404 in production, because Django's own media serving is a
