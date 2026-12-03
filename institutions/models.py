@@ -84,6 +84,7 @@ class BrandSection(models.Model):
         ('pills', 'Pills - short items, wrapped chips'),
         ('cards', 'Cards - one card per item'),
         ('feature', 'Feature - highlighted panel with intro'),
+        ('prose', 'Prose - paragraphs only, bullets ignored'),
     ]
 
     brand = models.ForeignKey(Brand, on_delete=models.CASCADE, related_name='sections')
@@ -111,6 +112,10 @@ class BrandSection(models.Model):
     @property
     def bullet_list(self):
         return as_lines(self.bullets)
+
+    @property
+    def intro_paragraphs(self):
+        return [p.strip() for p in self.intro.split('\n\n') if p.strip()]
 
 
 class Branch(models.Model):

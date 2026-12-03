@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{% block title %}Wisdom Coaching Centre{% endblock %}</title>
-<meta name="description" content="{% block description %}Wisdom Coaching Centre, part of the {{ group_name }} — tuition, NEET coaching, spoken English, Hindi, Abacus and daycare in Redhills, Chennai.{% endblock %}">
+<meta name="description" content="{% block description %}Wisdom Coaching Centre, part of the {{ group_name }} — tuition, preschool, daycare, speech therapy, spoken English, Hindi, Abacus and music in Redhills, Chennai.{% endblock %}">
 <link rel="icon" href="{% static 'img/home_slider/Wisdom-logo.ico' %}" type="image/x-icon">
 
 <!-- Bootstrap 4 + jQuery are still required by the About/Courses/Gallery pages and the modals -->
@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="{% static 'css/wcc.css' %}?v=3">
+<link rel="stylesheet" href="{% static 'css/wcc.css' %}?v=4">
 {% block link %}{% endblock %}
 <script src="{% static 'js/index_test.js' %}"></script>
 </head>
@@ -48,9 +48,10 @@
         <button class="dropbtn" type="button">Courses &amp; Services</button>
         <div class="dropdown__panel">
           <a href="{% url 'course' %}">All Courses</a>
-          <a href="{% url 'course' %}#academics">Academics</a>
+          <a href="{% url 'course' %}#academics">Tuition &amp; Tutorial</a>
           <a href="{% url 'course' %}#vac">Value-Added Courses</a>
-          {% if preschool_brand %}<a href="{% url 'preschool-home' %}">Preschool &amp; Playschool</a>{% endif %}
+          <a href="{% url 'speech-therapy' %}">Speech Therapy</a>
+          {% if preschool_brand %}<a href="{% url 'preschool-home' %}">Preschool &amp; Daycare</a>{% endif %}
         </div>
       </li>
       <li class="wdrop">
@@ -108,10 +109,18 @@
           <div class="form-group">
             <label for="Scourse">Course</label>
             <select id="Scourse" name="Scourse" class="form-control">
-              <option selected>Regular</option>
+              <option selected>Tuition (KG–12)</option>
+              <option>Tutorial (SSLC / 12th)</option>
               <option>Spoken English</option>
+              <option>Executive / VIP Spoken English</option>
               <option>Abacus</option>
-              <option>Hindi Prachar Sabha</option>
+              <option>Hindi Pracharak</option>
+              <option>Music</option>
+              <option>Handwriting</option>
+              <option>Reading &amp; Writing (Wisdom Foundation)</option>
+              <option>Phoneme</option>
+              <option>Speech Therapy</option>
+              <option>Preschool</option>
               <option>Day Care</option>
             </select>
           </div>
@@ -119,9 +128,11 @@
             <label for="Sclass">Class</label>
             <select id="Sclass" name="Sclass" class="form-control">
               <option selected>Choose</option>
+              <option>Preschool</option>
               <option>KG</option><option>I</option><option>II</option><option>III</option>
               <option>IV</option><option>V</option><option>VI</option><option>VII</option>
               <option>VIII</option><option>IX</option><option>X</option><option>XI</option><option>XII</option>
+              <option>Adult</option>
             </select>
           </div>
           <div class="form-group">
@@ -175,8 +186,8 @@
     <div class="footer-grid">
       <div>
         <h3>{{ group_name }}</h3>
-        <p>Wisdom Coaching Centre delivers academic coaching, NEET preparation and value-added
-           courses across our Redhills branches.</p>
+        <p>Tuition, Preschool, Daycare, Speech Therapy and value-added courses like Spoken English,
+           Music, Hindi and Abacus — complete educational solutions under one roof in Redhills, Chennai.</p>
         {% if preschool_brand %}
           <p><a href="{% url 'preschool-home' %}">{{ preschool_brand.name }} &rarr;</a></p>
         {% endif %}
@@ -205,6 +216,7 @@
           <li><a href="{% url 'Home' %}">Home</a></li>
           <li><a href="{% url 'about' %}">About Us</a></li>
           <li><a href="{% url 'course' %}">Courses &amp; Services</a></li>
+          <li><a href="{% url 'speech-therapy' %}">Speech Therapy</a></li>
           <li><a href="{% url 'gallery' %}">Gallery</a></li>
           <li><a href="{% url 'Faculty-portal' %}">Faculty Portal</a></li>
           <li><a href="#admission" onclick="admisionpop()">Apply Online</a></li>

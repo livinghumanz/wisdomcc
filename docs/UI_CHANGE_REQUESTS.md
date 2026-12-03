@@ -31,6 +31,15 @@ note under the item) · `DONE` · `DROPPED`
 
 -->
 
+### [BUILT] UI-003 — Content update: home, tuition, preschool, about, speech therapy
+- **Date:** 2026-12-03
+- **Page / screen:** home, courses (now the Tuition page), about, preschool, new Speech Therapy page
+- **What's wrong / what you want:** Client sent replacement copy for every public page plus a new
+  Speech Therapy page. NEET dropped.
+- **Reference:** "ebi-newreq.pdf" · [requests/UI-003-content-update.md](requests/UI-003-content-update.md)
+- **Notes:** Built and verified locally (tests + screenshots); **not yet deployed** — needs
+  `migrate` (institutions 0008, 0009). Client questions answered 2026-12-03 — see brief.
+
 ### [BUILT] UI-002 — Admin portal: students, marks, attendance, fees
 - **Date:** 2026-09-25
 - **Page / screen:** admin dashboard (`/Dashboard/admin/...`), student dashboard

@@ -1,8 +1,8 @@
 {% extends 'base.html' %}
 {% load static %}
 
-{% block title %}Wisdom Coaching Centre — Tuition, NEET Coaching & Value-Added Courses in Redhills, Chennai{% endblock %}
-{% block description %}Wisdom Coaching Centre, part of the {{ group_name }}. Tuition and one-to-one sessions, NEET coaching, spoken English, Hindi Prachar Sabha, Abacus, daycare and more across our Redhills branches.{% endblock %}
+{% block title %}Wisdom Group of Institutions — Best Coaching Centre in Redhills, Chennai{% endblock %}
+{% block description %}{{ group_name }}, Redhills, Chennai: Tuition from KG to Grade 12, Preschool, Daycare, Speech Therapy and value-added courses like Spoken English, Music, Hindi and Abacus — complete educational solutions under one roof.{% endblock %}
 
 {% block content %}
 
@@ -13,12 +13,12 @@
       <span class="eyebrow">{{ group_name }}</span>
       <h1>Two institutions. One commitment to your child.</h1>
       <p class="hero__lead">
-        From the first day of play school to the last exam before college — the Wisdom Group
+        From the first day of preschool to the last exam before college — the Wisdom Group
         has a place for every stage of your child's learning.
       </p>
       <div class="hero__stats hero__stats--center">
         <div class="hero__stat"><strong>Since 2018</strong><span>Serving Redhills &amp; Chennai</span></div>
-        <div class="hero__stat"><strong>Age 2 to 12th</strong><span>Play school to board exams</span></div>
+        <div class="hero__stat"><strong>Age 2 to 12th</strong><span>Preschool to board exams</span></div>
         <div class="hero__stat"><strong>7 days</strong><span>Classes every week</span></div>
       </div>
     </div>
@@ -44,13 +44,13 @@
         </span>
 
         <p class="choice__desc">
-          School-stream tuition, NEET preparation and value-added courses for Class 8 to 12,
-          with academic progress tracked and shared with parents all year.
+          Tuition from KG to Grade 12 for State Board, CBSE, ICSE and IGCSE, plus Spoken English,
+          Abacus, Hindi, Music and Speech Therapy — with progress tracked and shared with parents.
         </p>
 
         <span class="choice__meta">
-          <span class="choice__chip">NEET</span>
-          <span class="choice__chip">Class 8&ndash;12</span>
+          <span class="choice__chip">KG&ndash;12 Tuition</span>
+          <span class="choice__chip">Tutorial</span>
           <span class="choice__chip">Spoken English</span>
           <span class="choice__chip">Abacus</span>
         </span>
@@ -72,13 +72,13 @@
           </span>
           <span>
             <span class="choice__kicker">Early Years</span>
-            <span class="choice__name">{{ preschool_brand.name|default:"London Kids International Play School" }}</span>
+            <span class="choice__name">{{ preschool_brand.name|default:"London Kids International Preschool" }}</span>
           </span>
         </span>
 
         <p class="choice__desc">
           {{ preschool_brand.tagline|default:"Where Little Minds Grow, Explore, and Shine." }}
-          Play-based learning and a dedicated speech curriculum for ages 2 to 6.
+          Play-based learning, preschool and day care for ages 2 to 6.
         </p>
 
         <span class="choice__meta">
@@ -136,17 +136,18 @@
     <div class="row align-items-center">
       <div class="col-lg-7">
         <span class="eyebrow">About Wisdom</span>
-        <h2>A holistic education, in an ambiance built for learning.</h2>
+        <h2>Complete educational solutions under one roof.</h2>
         <p>
-          Wisdom Coaching Centre (WCC) facilitates superior lecturing for all subjects of the school
-          stream, plus training and soft-skills programmes for individuals looking for an upgraded
-          grade at the institutions where they study. Throughout the year we offer continuing
-          education courses, seminars and cycle-test based learning delivered by experienced faculty.
+          Wisdom Group of Institutions is a trusted name in Redhills, Chennai, known for
+          delivering high-quality academic coaching and holistic skill development programs
+          serving Tuition, Preschool, Daycare, Speech Therapy and Value Added Courses like
+          Spoken English, Music, Hindi and Abacus. We provide structured, student-focused
+          learning in a safe and disciplined environment, helping children and adults grow
+          with confidence, clarity, and competence.
         </p>
         <p>
-          This sprawling institution provides a holistic education in an ambiance that makes no
-          compromise on discipline, dedication and commitment. We ensure that students who pass out
-          turn out to be academically brilliant, morally upright and empowered individuals.
+          If you are searching for the best coaching centre in Redhills near you, Wisdom Coaching
+          Centre offers complete educational solutions under one roof.
         </p>
         <a class="wbtn wbtn--ghost" href="{% url 'about' %}#management">Meet our management</a>
       </div>
@@ -169,67 +170,62 @@
     <div class="section__head">
       <span class="eyebrow">What we offer</span>
       <h2>Courses &amp; Services</h2>
-      <p>From NEET preparation to spoken English, Abacus and daycare — everything under one roof.</p>
+      <p>From KG&ndash;12 tuition to Spoken English, Abacus, Hindi, Music and Speech Therapy — everything under one roof.</p>
     </div>
 
     <div class="wcard-grid wcard-grid--3">
       <article class="wcard">
-        <div class="wcard__media"><img src="{% static 'img/courses/wisdomNeet.jpg' %}" alt="NEET coaching" loading="lazy"></div>
+        <div class="wcard__media"><img src="{% static 'img/courses/regclass.jpg' %}" alt="Tuition classes" loading="lazy"></div>
         <div class="wcard__body">
-          <span class="wcard__tag">NEET</span>
-          <h3>NEET Crash Course &amp; Repeaters</h3>
-          <p>Forty days of intensive daily coaching across Physics, Chemistry, Botany and Zoology,
-             with NEET-pattern tests throughout and a full revision track for repeaters.</p>
+          <span class="wcard__tag">KG&ndash;12</span>
+          <h3>Tuition</h3>
+          <p>State Board, CBSE, ICSE and IGCSE coaching with small batches, regular tests, revision cycles and progress tracking.</p>
+          <a href="{% url 'course' %}#tuition" style="margin-top:auto;font-weight:700;">Read more &rarr;</a>
         </div>
       </article>
-
       <article class="wcard">
-        <div class="wcard__media"><img src="{% static 'img/courses/regclass.jpg' %}" alt="Regular school coaching" loading="lazy"></div>
+        <div class="wcard__media"><img src="{% static 'img/courses/mocktest.jpg' %}" alt="Tutorial and revision tests" loading="lazy"></div>
         <div class="wcard__body">
-          <span class="wcard__tag">Class 8&ndash;12</span>
-          <h3>Regular School Coaching</h3>
-          <p>Academic coaching across State Board, CBSE, ICSE and IGCSE curricula, including
-             one-to-one sessions where a student needs focused attention.</p>
+          <span class="wcard__tag">SSLC &amp; 12th</span>
+          <h3>Tutorial</h3>
+          <p>For students retaking exams or improving grades after SSLC or Grade 12 — concept revision, remedial support and continuous internal tests.</p>
+          <a href="{% url 'course' %}#tutorial" style="margin-top:auto;font-weight:700;">Read more &rarr;</a>
         </div>
       </article>
-
       <article class="wcard">
-        <div class="wcard__media"><img src="{% static 'img/courses/mocktest.jpg' %}" alt="Mock tests" loading="lazy"></div>
-        <div class="wcard__body">
-          <span class="wcard__tag">Practice</span>
-          <h3>Weekly Mock Tests</h3>
-          <p>Ten mock tests under real exam conditions, building accuracy, confidence and
-             time management before it matters.</p>
-        </div>
-      </article>
-
-      <article class="wcard">
-        <div class="wcard__media"><img src="{% static 'img/courses/valueaddedcourse.jpg' %}" alt="Value-added courses" loading="lazy"></div>
-        <div class="wcard__body">
-          <span class="wcard__tag">VAC</span>
-          <h3>Value-Added Courses</h3>
-          <p>Spoken English, communication training and life skills that go beyond the syllabus —
-             plus music, drawing and yoga as part of a rounded programme.</p>
-        </div>
-      </article>
-
-      <article class="wcard">
-        <div class="wcard__media"><img src="{% static 'img/courses/hindi.jpg' %}" alt="Hindi courses" loading="lazy"></div>
+        <div class="wcard__media"><img src="{% static 'img/courses/valueaddedcourse.jpg' %}" alt="Spoken English class" loading="lazy"></div>
         <div class="wcard__body">
           <span class="wcard__tag">Language</span>
-          <h3>Hindi Prachar Sabha &amp; Spoken Hindi</h3>
-          <p>Structured Hindi courses through Dakshin Bharat Hindi Prachar Sabha, alongside
-             conversational spoken Hindi.</p>
+          <h3>Spoken English</h3>
+          <p>Led by Prof. D. Ebinezer, for students, homemakers and professionals — plus an Executive / VIP programme for business leaders.</p>
+          <a href="{% url 'course' %}#spoken-english" style="margin-top:auto;font-weight:700;">Read more &rarr;</a>
         </div>
       </article>
-
       <article class="wcard">
         <div class="wcard__media"><img src="{% static 'img/courses/abacus.jpg' %}" alt="Abacus training" loading="lazy"></div>
         <div class="wcard__body">
-          <span class="wcard__tag">Skills</span>
+          <span class="wcard__tag">Mental Math</span>
           <h3>Abacus Training</h3>
-          <p>Mental arithmetic that strengthens concentration, memory and problem-solving from
-             a tender age.</p>
+          <p>A level-based programme that builds calculation speed, memory, concentration and logical reasoning from an early age.</p>
+          <a href="{% url 'course' %}#abacus" style="margin-top:auto;font-weight:700;">Read more &rarr;</a>
+        </div>
+      </article>
+      <article class="wcard">
+        <div class="wcard__media"><img src="{% static 'img/courses/hindi.jpg' %}" alt="Hindi Pracharak course" loading="lazy"></div>
+        <div class="wcard__body">
+          <span class="wcard__tag">Certified</span>
+          <h3>Hindi Pracharak</h3>
+          <p>A structured 6-month certified course in reading, writing, grammar and communication, with Prachar Sabha exam preparation.</p>
+          <a href="{% url 'course' %}#hindi" style="margin-top:auto;font-weight:700;">Read more &rarr;</a>
+        </div>
+      </article>
+      <article class="wcard">
+        <div class="wcard__media course__art" style="border-radius:0;box-shadow:none;aspect-ratio:16/10;" aria-hidden="true">🗣️</div>
+        <div class="wcard__body">
+          <span class="wcard__tag">Children</span>
+          <h3>Speech Therapy</h3>
+          <p>Help with articulation, stammering, delayed speech and language delays, through personalized assessment and tracked progress.</p>
+          <a href="{% url 'speech-therapy' %}" style="margin-top:auto;font-weight:700;">Read more &rarr;</a>
         </div>
       </article>
     </div>
@@ -252,7 +248,7 @@
         <span class="eyebrow">Also part of the group</span>
         <h3>{{ preschool_brand.name }}</h3>
         <p>{{ preschool_brand.tagline|default:"Early years education for ages 2 to 6." }}
-           Play Group, Nursery, Junior KG and Senior KG — admissions open.</p>
+           Play Group, Nursery, Junior KG, Senior KG and Day Care — admissions open.</p>
       </div>
       <a class="wbtn wbtn--amber" href="{% url 'preschool-home' %}">Visit {{ preschool_brand.short_name }}</a>
     </div>

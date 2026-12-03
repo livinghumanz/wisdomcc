@@ -30,6 +30,9 @@ def course_service(request):
         return render(request,'home/Wcourses_service.html',{'result':'1','data':admit})
     return render(request,'home/Wcourses_service.html')
 
+def speech_therapy(request):
+    return render(request,'home/WSpeech_therapy.html')
+
 def gallery(request):
     return render(request,'home/WGallery.html')
 

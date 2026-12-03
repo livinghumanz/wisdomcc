@@ -41,7 +41,8 @@ body.preschool {
 .preschool h2 { font-size: clamp(1.6rem, 3.6vw, 2.4rem); }
 .preschool h3 { font-size: 1.25rem; }
 .preschool p { margin: 0 0 1rem; }
-.preschool a { color: var(--blue); }
+/* :where() keeps this at element specificity so .btn / .wa-float colours win. */
+:where(.preschool) a { color: var(--blue); }
 
 .wrap { width: min(100% - 2.5rem, var(--wrap)); margin-inline: auto; }
 .section { padding: clamp(3rem, 7vw, 5.5rem) 0; }
@@ -71,13 +72,13 @@ body.preschool {
   font-size: 26px; background: conic-gradient(var(--pink), var(--orange), var(--yellow), var(--green), var(--blue), var(--purple), var(--pink));
   box-shadow: inset 0 0 0 5px var(--white);
 }
-.brandmark__text { display: flex; flex-direction: column; line-height: 1.15; }
+.brandmark__text { display: flex; flex-direction: column; line-height: 1.15; max-width: 175px; }
 .brandmark__name { font-family: 'Baloo 2', 'Nunito', sans-serif; font-weight: 800; font-size: 1.02rem; color: var(--navy); }
 .brandmark__sub { font-size: .62rem; letter-spacing: .08em; text-transform: uppercase; color: var(--pink); font-weight: 700; }
 
 .nav-links { display: flex; align-items: center; gap: .1rem; list-style: none; margin: 0; padding: 0; min-width: 0; }
 .nav-links a {
-  display: block; padding: .5rem .62rem; border-radius: 99px; text-decoration: none;
+  display: block; padding: .5rem .5rem; border-radius: 99px; text-decoration: none;
   color: var(--navy); font-weight: 700; font-size: .92rem; white-space: nowrap;
 }
 .nav-links a:hover, .nav-links a:focus-visible { background: #fdeef5; color: var(--pink); }

@@ -1,7 +1,7 @@
 {% extends 'institutions/preschool_base.html' %}
 
 {% block title %}{{ brand.name }} — Preschool, Playschool & Daycare in Redhills, Chennai{% endblock %}
-{% block description %}{{ brand.short_name }}: Play Group, Nursery, Junior KG and Senior KG in Redhills, Chennai. Play-based learning, speech development programme and a safe, caring campus. Admissions open.{% endblock %}
+{% block description %}{{ brand.short_name }}: Play Group, Nursery, Junior KG, Senior KG and Day Care for ages 2 to 6 in Redhills, Chennai. Play-based learning in a safe, caring campus. Admissions open.{% endblock %}
 
 {% block content %}
 
@@ -78,10 +78,15 @@
     <div class="section__head">
       <div class="rainbow-rule"></div>
       <h2>{{ section.title }}</h2>
-      {% if section.intro and section.layout != 'feature' %}<p>{{ section.intro }}</p>{% endif %}
+      {% if section.intro and section.layout != 'feature' and section.layout != 'prose' %}<p>{{ section.intro }}</p>{% endif %}
     </div>
 
-    {% if section.layout == 'feature' %}
+    {% if section.layout == 'prose' %}
+      <div style="max-width:820px;margin:0 auto;">
+        {% for paragraph in section.intro_paragraphs %}<p>{{ paragraph }}</p>{% endfor %}
+        {% if section.outro %}<p class="feature__outro">{{ section.outro }}</p>{% endif %}
+      </div>
+    {% elif section.layout == 'feature' %}
       <div class="feature">
         {% if section.intro %}<p>{{ section.intro }}</p>{% endif %}
         <ul class="feature__list">

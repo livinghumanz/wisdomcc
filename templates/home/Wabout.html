@@ -1,27 +1,26 @@
 {% extends 'base.html' %}
 {% load static %}
 
-{% block title %}About Wisdom Coaching Centre — Our Story & Management{% endblock %}
-{% block description %}Wisdom Coaching Centre was established on 20 June 2018 in Redhills, Chennai. Meet the management behind the {{ group_name }}.{% endblock %}
+{% block title %}About Us — Leadership Team, Wisdom Coaching Centre, Redhills, Chennai{% endblock %}
+{% block description %}Meet the leadership of Wisdom Coaching Centre, Redhills, Chennai — Prof. D. Ebinezer and Mrs. C. Dency Ebinezer. Our mission, vision, founder's message and academic tracking model.{% endblock %}
 
 {% block content %}
 
 <section class="hero">
   <div class="wrap hero__grid">
     <div>
-      <span class="eyebrow">About Us</span>
-      <h1>Established 20 June 2018.</h1>
+      <span class="eyebrow">Leadership Team &middot; Redhills, Chennai</span>
+      <h1>Experienced Academic Leaders Driving Excellence in Education</h1>
       <p class="hero__lead">
-        For the comfort of students, the management has furnished the institute distinctively
-        from other surrounding institutions — school-like infrastructure, hassle-free power
-        supply, a first aid kit, drinking water, telephone facilities to reach parents, a
-        photocopy machine and rest room facilities.
+        Wisdom Coaching Centre in Redhills, Chennai is led by a team of highly qualified educators and
+        experienced professionals committed to academic excellence and student development. Our leadership
+        team combines expertise in language training, engineering, early childhood education, psychology, and
+        corporate management, making WCC one of the most trusted coaching centres in Redhills.
       </p>
       <p>
-        Wisdom takes every effort towards students' academic growth: classes all seven days of
-        the week, unit-wise portion lecturing, subject-wise examinations, revised examination
-        papers drawn for parental attention, parents' and teachers' meetings, and continuous
-        tracking of each ward's academic performance.
+        With a strong foundation in academics and student-focused learning methodologies, our leaders ensure that
+        every program at Wisdom Coaching Centre maintains high educational standards, structured planning, and
+        measurable results.
       </p>
       <div class="hero__actions">
         <a class="wbtn wbtn--primary" href="#admission" onclick="admisionpop()">Apply Online</a>
@@ -39,13 +38,13 @@
   <div class="wrap">
     <div class="section__head">
       <span class="eyebrow">Our people</span>
-      <h2>Meet Our Management</h2>
+      <h2>Leadership Team</h2>
     </div>
 
-    <div class="wcard-grid" style="max-width:900px;margin-inline:auto;">
+    <div class="wcard-grid wcard-grid--2" style="max-width:980px;margin-inline:auto;">
       {% for member in wcc_team %}
-      <article class="wcard">
-        <div class="wcard__media" style="aspect-ratio:1;">
+      <article class="wcard wcard--profile">
+        <div class="wcard__media">
           {% if member.photo %}
             <img src="{{ member.photo.url }}" alt="{{ member.name }}" loading="lazy">
           {% elif member.photo_static %}
@@ -55,7 +54,7 @@
         <div class="wcard__body">
           <h3>{{ member.name }}</h3>
           {% if member.role %}<span class="wcard__tag">{{ member.role }}</span>{% endif %}
-          {% if member.bio %}<p>{{ member.bio }}</p>{% endif %}
+          {% if member.bio %}{{ member.bio|linebreaks }}{% endif %}
         </div>
       </article>
       {% endfor %}
@@ -63,6 +62,109 @@
   </div>
 </section>
 {% endif %}
+
+<section class="section" id="mission">
+  <div class="wrap">
+    <div class="section__head">
+      <span class="eyebrow">What drives us</span>
+      <h2>Our Mission &amp; Vision</h2>
+    </div>
+    <div class="vm-pair" style="max-width:980px;margin-inline:auto;">
+      <div>
+        <h3>Our Mission</h3>
+        <p>At Wisdom, our mission is to enable students to understand subject concepts clearly through interaction
+          and guided learning, helping them avoid confusion and build strong academic foundations.</p>
+      </div>
+      <div>
+        <h3>Our Vision</h3>
+        <p>Our vision is to create a disciplined student community equipped with sound subject knowledge, strong
+          character, and the confidence to face higher studies and future challenges successfully.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--white" id="founder-message">
+  <div class="wrap">
+    <div class="section__head">
+      <span class="eyebrow">From the founder</span>
+      <h2>Message from Prof. D. Ebinezer</h2>
+      <p>Founder, Wisdom Group of Institutions</p>
+    </div>
+    <div class="letter">
+      <p>Dear Parents and lovable students, Greetings from Wisdom Group of Institutions. Education is more than
+        memorizing lessons — it is about nurturing curiosity, building confidence, and developing lifelong learning
+        skills. Our mission is to create an environment where every child and adult feels supported, challenged, and
+        inspired to reach their full potential.</p>
+      <p>With over ten years of experience as an academic teacher and language trainer, I have seen firsthand how
+        activity-based and practical learning transforms students. This belief forms the foundation of Wisdom
+        Coaching Centre, where we blend academic rigor with interactive learning methods. Our programs, ranging
+        from preschool and kindergarten to KG–12 tuition, spoken English classes, abacus training, and specialized
+        skill programs, are designed to foster both intellectual growth and personal confidence.</p>
+      <p>We understand that parents in Redhills and across Chennai are seeking trustworthy, high-quality
+        educational guidance. That is why every class, activity, and session at WCC is carefully structured to deliver
+        measurable results while keeping students engaged, motivated, and enthusiastic about learning.</p>
+      <p>Our leadership team brings expertise in academics, early childhood education, corporate management,
+        psychology, and advanced research, ensuring that Wisdom Coaching Centre remains a centre of excellence
+        in Redhills, Chennai. We focus not only on academic success but also on building well-rounded individuals
+        prepared for the challenges of tomorrow.</p>
+      <p>If you are looking for a coaching centre in Redhills or Chennai that prioritizes student success, personalized
+        learning, and holistic development, Wisdom Coaching Centre is your trusted partner. We welcome you to
+        join our growing family and experience the difference that expert guidance and passionate teaching can
+        make.</p>
+      <p class="letter__motto">Education with Purpose. Learning with Confidence. Excellence with Wisdom.</p>
+      <p class="letter__sign">— Prof. D. Ebinezer</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="tracking">
+  <div class="wrap prose">
+    <div class="section__head">
+      <span class="eyebrow">How we work</span>
+      <h2>Our Specialties and Tracking Model</h2>
+    </div>
+    <p>Safety is our top priority. Our classrooms and premises are monitored through <strong>CCTV surveillance
+      systems</strong>, ensuring continuous supervision, transparency, and peace of mind for parents. Child-friendly
+      infrastructure, hygienic facilities, and structured classroom layouts create a secure and comfortable
+      environment for learning.</p>
+
+    <h3 style="margin-top:2rem;">Structured Academic Monitoring &amp; Performance Tracking</h3>
+    <p>At WCC, we strongly believe that consistent evaluation leads to consistent improvement. Our academic
+      system includes:</p>
+    <ul class="checklist">
+      <li><strong>Parent-Teacher Connect Programs</strong> providing regular updates about student progress,
+        performance, and classroom activities.</li>
+      <li><strong>Daily academic tracking tools</strong> to monitor homework completion, concept clarity, and classroom
+        participation.</li>
+      <li><strong>Structured performance analysis for SSLC and Plus 2 students</strong>, ensuring they stay aligned
+        with board examination standards.</li>
+      <li><strong>Internal tests and revision assessments</strong> conducted systematically to identify strengths and
+        improvement areas.</li>
+      <li><strong>Seven-day academic engagement model</strong>, designed to maintain continuity, discipline, and steady
+        progress.</li>
+    </ul>
+    <p>This structured approach ensures that students are not only exam-ready but also confident in their
+      understanding of subjects. Continuous assessment allows us to provide timely support, remedial attention,
+      and performance enhancement strategies whenever needed.</p>
+  </div>
+</section>
+
+<section class="section section--navy" id="student-login">
+  <div class="wrap section__head" style="margin-bottom:0;">
+    <span class="eyebrow">For parents</span>
+    <h2>Student’s Login — An Exclusive Student’s Tracking Tool</h2>
+    <p>Our website provides a secure parent login portal that allows parents to easily monitor their child’s academic
+      progress and daily activities. Through this portal, parents can view live attendance records, check internal
+      and external examination marks, and access the student’s growth card to track overall development. The
+      platform also offers a convenient online fee payment facility, making transactions quick and simple. In
+      addition, parents can share their feedback directly through the portal, helping us maintain strong
+      communication and continuously improve our services.</p>
+    <div class="hero__actions" style="justify-content:center;">
+      <a class="wbtn wbtn--primary" href="#login" onclick="loginpop()">Parent / Student Login</a>
+    </div>
+  </div>
+</section>
 
 <section class="section">
   <div class="wrap">

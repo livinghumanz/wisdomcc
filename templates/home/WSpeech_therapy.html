@@ -1,0 +1,101 @@
+{% extends 'base.html' %}
+
+{% block title %}Trusted Speech Therapy Centre in Redhills, Chennai for Children{% endblock %}
+{% block description %}Speech therapy for children in Redhills, Chennai: articulation disorders, stammering, delayed speech, phonological disorders, language delays and pronunciation difficulties, with personalized assessment and progress tracking.{% endblock %}
+
+{% block content %}
+
+<section class="hero">
+  <div class="wrap">
+    <div class="hero__center" style="padding-bottom:clamp(2.4rem,5vw,3.6rem);">
+      <span class="eyebrow">Speech Therapy</span>
+      <h1>Speech therapy for children in Redhills, Chennai</h1>
+      <p class="hero__lead">
+        Speech therapy is a treatment that helps people improve their ability to speak, communicate, and
+        understand language. It supports the children’s language development and boosts confidence in speaking.
+      </p>
+      <div class="hero__actions">
+        <a class="wbtn wbtn--primary" href="#admission" onclick="admisionpop()">Book an Assessment</a>
+        {% with b=wcc_branches.0 %}{% if b.phone_list %}
+          <a class="wbtn wbtn--ghost" href="tel:{{ b.phone_list.0 }}">Call {{ b.phone_list.0 }}</a>
+        {% endif %}{% endwith %}
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--white">
+  <div class="wrap prose">
+    <h2>Speech and language development programmes</h2>
+    <p>We provide comprehensive speech and language development programs designed to support children
+      facing a variety of communication challenges. Our expert team works closely with young learners to
+      address issues such as:</p>
+    <div class="chips">
+      <span>Articulation disorders</span>
+      <span>Stammering (stuttering)</span>
+      <span>Delayed speech</span>
+      <span>Phonological disorders</span>
+      <span>Expressive and receptive language delays</span>
+      <span>Pronunciation difficulties</span>
+    </div>
+    <p>We understand that effective communication is the foundation for academic success, social confidence,
+      and personal development. Our programs emphasize early intervention, which plays a critical role in
+      improving speech clarity, language comprehension, and overall communication skills. Through
+      individualized therapy plans, children gradually overcome barriers, build confidence, and develop the tools
+      needed for effective interaction in both academic and social settings.</p>
+
+    <h2 style="margin-top:2.4rem;">How We Help Children Thrive</h2>
+    <p>Our approach combines evidence-based speech therapy techniques, play-based activities, and interactive
+      exercises to make learning engaging and effective. Each child receives a personalized assessment to identify
+      specific challenges, followed by a structured program tailored to their unique needs. Progress is closely
+      monitored, ensuring measurable outcomes and consistent improvement in speech, language, and
+      communication abilities.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section__head">
+      <span class="eyebrow">Why us</span>
+      <h2>Why Choose Our Speech Therapy Programs?</h2>
+    </div>
+    <div class="numbered">
+      <div>
+        <h3>Personalized, Child-Centered Therapy</h3>
+        <p>Every session is designed to meet the individual needs of your child.</p>
+      </div>
+      <div>
+        <h3>Structured Progress Tracking</h3>
+        <p>Regular assessments and documented progress ensure measurable improvements.</p>
+      </div>
+      <div>
+        <h3>Qualified Pediatric Speech Therapists</h3>
+        <p>Experienced professionals skilled in handling a wide range of speech and language challenges.</p>
+      </div>
+      <div>
+        <h3>Early Intervention Benefits</h3>
+        <p>Timely therapy enhances academic performance, social skills, and confidence.</p>
+      </div>
+      <div>
+        <h3>Supportive Learning Environment</h3>
+        <p>Therapy is conducted in a nurturing, patient, and motivating atmosphere for children to communicate freely.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--navy">
+  <div class="wrap section__head" style="margin-bottom:0;">
+    <span class="eyebrow">Get started</span>
+    <h2>Help your child speak with confidence</h2>
+    <p>We are committed to helping children develop clear speech, strong language skills, and effective
+      communication. With professional guidance, continuous monitoring, and a child-focused approach, our
+      speech therapy programs empower young learners to express themselves confidently and excel in both
+      school and life.</p>
+    <div class="hero__actions" style="justify-content:center;">
+      <a class="wbtn wbtn--primary" href="#admission" onclick="admisionpop()">Book an Assessment</a>
+    </div>
+  </div>
+</section>
+
+{% endblock %}

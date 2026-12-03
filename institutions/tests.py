@@ -44,3 +44,11 @@ class PreschoolHomeTests(TestCase):
         section = BrandSection.objects.create(brand=self.brand, key='f', title='F',
                                               bullets='One\n\n  \nTwo\n')
         self.assertEqual(section.bullet_list, ['One', 'Two'])
+
+    def test_prose_section_renders_paragraphs_not_bullets(self):
+        BrandSection.objects.create(brand=self.brand, key='daycare', title='Day Care', layout='prose',
+                                    intro='First para.\n\nSecond para.', bullets='Ignored bullet')
+        response = self.client.get(reverse('preschool-home'))
+        self.assertContains(response, '<p>First para.</p>', html=True)
+        self.assertContains(response, '<p>Second para.</p>', html=True)
+        self.assertNotContains(response, 'Ignored bullet')

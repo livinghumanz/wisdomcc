@@ -1,314 +1,305 @@
 {% extends 'base.html' %}
-
 {% load static %}
 
-{% block title %} About Us {% endblock %}   
-{% block link %}
-    <link rel="stylesheet" href="{% static 'css/Whomepage.css' %}">
-{% endblock %}
+{% block title %}Tuition Centre in Redhills, Chennai — KG to Grade 12, Spoken English, Abacus, Hindi &amp; More{% endblock %}
+{% block description %}Wisdom Coaching Centre, Redhills: KG to Grade 12 tuition for State Board, CBSE, ICSE and IGCSE, SSLC and 12th tutorials, Spoken English, Executive Spoken English, Abacus, Hindi Pracharak, Music, Handwriting and phonics.{% endblock %}
 
-{% block content %} 
-<!-------------------------------->
-    <div class="course-service">
-        <center><h1 style="font-family:'Fredoka One',cursive;">Courses and Services</h1></center>
-        <div style="padding: 1%;" >
-            
-            <!---
-            <b><span>Wisdom’s NEET Crash Course :</span></b>
-            <ul style="list-style-type: none;">
-                <li>
-                    <p>Welcome to Wisdom’s NEET Crash. By selecting our centre, you have made the right choice for meeting your career aspirations. For
-                        NEET 2021, Wisdom Coaching Centre, has launched a 40 days crash course. In this course, intensive training in all the four subjects for NEET
-                        (Botany, Chemistry, Physics and Zoology) has been planned. Each day coaching in all the four subjects will be carried out followed by a
-                        NEET pattern test. Once in a week a Mock Test in NEET pattern will be organized. At the end of the course, FIVE (5) mock tests have been
-                        planned. In total, 10 mock tests are organized within 40 days.<br>
-                        Mock tests help the students to manage the necessary skills required for qualifying NEET. The special features for our training is
-                        short cut, key points, time management techniques are regularly cultivated. Our congenial learning space provides uncompromised
-                        learning ambience. Focussed training with skill-based approach helps the students for stable performance. Current and updated teaching
-                        methodology helps the students to score high.<br>
-                        Round the clock doubt clearing and interactive sessions rapids the learning process. Best monitoring of attendance, transparent
-                        actual course progress tracking system updates the students’ progress in time, on time and every time to parents and other stakeholders.<br>
-                        
-                        What else, Come ON! Let’s MEET NEET with confidence</p>
-                </li>
-            </ul>
+{% block content %}
 
-            <b><span>Wisdom’s NEET Course for Diehard Achievers :</span></b>
-            <ul style="list-style-type: none;">
-                <li>
-                    <p>Number of appearance in NEET doesn’t matters, as long as one is determined to achieve, 64 years Odisha man, Kishore Pradhan
-                        (Born: 1956, a retired banker) has cleared NEET 2019, more details could be read from here. Now, it is your choice to work for your dream.
-                        Also, excellent institutions in Philippines, Russia, Uzbekistan, Caribbean Islands, Africa, South America have opened their doors for
-                        Indian students with NEET score. Sometimes, scholarships are offered too! Come let’s rewrite your NEET efforts as excellently qualified.
-                        Our repeaters programme starts with the complete revision of Class 11 &amp; 12 syllabus, to identify the backlog in understanding and
-                        rectifying it. As we are covering unit wise pattern, unit wise NEET pattern tests will be organized apart from the regular NEET patter test.
-                        Depending on the weightage, a greater number of NEET pattern tests will be organized on those particular topics. Apart from this,
-                        periodical mock test will be there.<br>
-                        This hassle free (as the candidate doesn’t have to go to school, but concentrating on NEET alone), dedicated learning in a vibrant
-                        academic ambience eases the exhaustive and intensive preparations to crack NEET examination. The 24 x 7 learning assistance in the form
-                        of flexible doubt clearing session and group discussion programme level the student personality and competitive ability.<br>
-                        We invite you to experience this eternal educational upliftment!!!</p>
-                </li>
-            </ul>
-
-            <b><span>Wisdom’s Value-Added Courses (VAC) :</span></b>
-            <ul style="list-style-type: none;">
-                <li>
-                    <p>Wisdom Coaching Centre’s role doesn’t end with this. As the competitive world demands multi-faceted approach, we have
-                        extended our coaching in English communication, Hindi courses of Dakshin Bharat Hindi Prachar Sabha. For enhancing the arithmetic
-                        ability ABACUS training is provided.<br>
-                        With advanced audio-visual and ICT based hybrid teaching methodologies, we ease the language learning, train efficiently in
-                        corporate and business communication. Our faculties undertake special courses for preparing IELTS &amp; other English language examinations.<br>
-                        <b>HINDI</b><br>
-                        Learning a language will not push to down level, but open up mind and soul to interact with another set of humans. As these higher
-                        order thoughts are accepted widely, we cater HINDI learning through the structured courses of Dakshin Bharata Hindi Prachar Sabha.<br>
-                        <b>ABACUS </b><br>
-                        As multi-tasking skills become mandatory, irrespective of arts / science / engineering or life sciences, a strong fundamental in
-                        mathematics has become one of the skill set. Instead of running behind for developing mathematical skills during the job searching period,
-                        we provide ABACUS training at a tender age, there by the students are equipped to meet the forthcoming demands and challenges.</p>
-                </li>
-            </ul>
-
-            <b><span>Wisdom’s Regular Courses :</span></b>
-            <ul style="list-style-type: none;">
-                <li>
-                    <p>Wisdom Coaching Centre’s coaching for regular courses starts from Class 8 to Class 12. As our centre is capped with faculties of
-                        diversified academic experience and subject expertise, we provide coaching to: Tamilnadu State Board, Pondicherry State Board, CBSE,
-                        ICSE, IGCSE, Other State Board etc., Our experienced faculties deliver the study materials in a lucid fashion which help the students to like
-                        the subjects, irrespective of difficulties. This cared-academic coaching lays the groundwork for competitive examinations which the student
-                        supposed to appear. When complete foundation is laid strongly in lower classes, it eventually transforms the student for a better
-                        performance in their higher classes. Strong fundamental in the subjects, improves the confidence of facing different types of competitive
-                        examination to fulfil their career aspirations.</p>
-                </li>
-            </ul>
-            -->
-        
-
-
-    <!------------------------Updated Course services -------->
-
-<div class="row">
-    <!-- Card for Neet -->
-    <div class="col-lg-4 col-md-6">
-    <div class="single-class">
-    <div class="class-image">
-    <a href="javascript:;">
-    <img src="{% static 'img/courses/wisdomNeet.jpg' %}" alt="NEET" loading="lazy" style="height: 300px; width: 440px; object-fit: cover;">
-    </a>
-    </div>
-    <div class="class-content">
-    <!-- <div class="price">$880</div> -->
-    <h3>
-    <a href="javascript:;">Wisdom’s NEET Crash Course</a>
-    </h3>
-    <p>Wisdom Coaching Centre offers a 40-day NEET Crash Course with intensive daily coaching in Physics, Chemistry, 
-        Botany and Zoology. Regular NEET-pattern tests, weekly mock exams and focused revision help students strengthen concepts, 
-        manage time effectively and improve overall performance. Our NEET Repeaters Program is designed for determined aspirants with complete revision of Class 11 and 12 syllabus. 
-        Unit-wise coaching and frequent tests help identify learning gaps and ensure steady academic progress.
-    </p>
-    </div>
-    </div>
-    </div>
-
-    <!-- Card for Weekly Mock Tests & Practice -->
-    <div class="col-lg-4 col-md-6">
-    <div class="single-class">
-    <div class="class-image">
-    <a href="javascript:;">
-    <img src="{% static 'img/courses/mocktest.jpg' %}" alt="Mock Tests" loading="lazy" style="height: 300px; width: 440px; object-fit: cover;">
-    </a>
-    </div>
-    <div class="class-content">
-    <!-- <div class="price">$790</div> -->
-    <h3>
-    <a href="javascript:;">Weekly Mock Tests & Practice</a>
-    </h3>
-    <p>To enhance exam readiness, students attend regular NEET-pattern tests and weekly mock exams. 
-        A total of 10 mock tests are conducted to improve accuracy, 
-        confidence and time management under real exam conditions.</p>
-    </div>
-    </div>
-    </div>
-
-    <!-- Card for Regular School Coaching (Class 8–12) -->
-    <div class="col-lg-4 col-md-6">
-    <div class="single-class">
-    <div class="class-image">
-    <a href="javascript:;">
-    <img src="{% static 'img/courses/regclass.jpg' %}" alt="Regular School Coaching (Class 8–12)" loading="lazy" style="height: 300px; width: 440px; object-fit: cover;">
-    </a>
-    </div>
-    <div class="class-content">
-    <!-- <div class="price">$590</div> -->
-    <h3>
-    <a href="javascript:;">Regular School Coaching (Class 8–12)</a>
-    </h3>
-    <p>Wisdom Coaching Centre provides regular academic coaching for Class 8 to 12 across State Board, CBSE, ICSE and IGCSE curricula. Strong fundamentals and expert guidance prepare students for both school and competitive exams.</p>
-    </div>
-    </div>
-    </div>
-
-    <!-- Card for Value-Added Courses (VAC) -->
-    <div class="col-lg-4 col-md-6">
-    <div class="single-class">
-    <div class="class-image">
-    <a href="javascript:;">
-    <img src="{% static 'img/courses/valueaddedcourse.jpg' %}" alt="Value-Added Courses (VAC)" loading="lazy" style="height: 300px; width: 440px; object-fit: cover;">
-    </a>
-    </div>
-    <div class="class-content">
-    <!-- <div class="price">$590</div> -->
-    <h3>
-    <a href="javascript:;">Value-Added Courses (VAC)</a>
-    </h3>
-    <p>Wisdom’s Value-Added Courses enhance overall student development through English communication training, 
-        Hindi courses and ABACUS programs, equipping learners with essential academic and life skills.</p>
-    </div>
-    </div>
-    </div>
-
-    <!-- Card for Hindi Language Courses -->
-    <div class="col-lg-4 col-md-6">
-    <div class="single-class">
-    <div class="class-image">
-    <a href="javascript:;">
-    <img src="{% static 'img/courses/hindi.jpg' %}" alt="Hindi Language Courses" loading="lazy" style="height: 300px; width: 440px; object-fit: cover;">
-    </a>
-    </div>
-    <div class="class-content">
-    <!-- <div class="price">$880</div> -->
-    <h3>
-    <a href="javascript:;">Hindi Language Courses</a>
-    </h3>
-    <p>Structured Hindi language courses offered through Dakshin Bharata Hindi Prachar Sabha help students build confidence in communication while expanding cultural and linguistic understanding.</p>
-    </div>
-    </div>
-    </div>
-
-    <!-- Card for ABACUS Training -->
-    <div class="col-lg-4 col-md-6">
-    <div class="single-class">
-    <div class="class-image">
-    <a href="javascript:;">
-    <img src="{% static 'img/courses/abacus.jpg' %}" alt="ABACUS Training" loading="lazy" style="height: 300px; width: 440px; object-fit: cover;">
-    </a>
-    </div>
-    <div class="class-content">
-    <!-- <div class="price">$790</div> -->
-    <h3>
-    <a href="javascript:;">ABACUS Training</a>
-    </h3>
-    <p>ABACUS training strengthens mental arithmetic skills and improves concentration, memory and problem-solving ability, preparing students to meet future academic and competitive challenges.</p>
-    </div>
-    </div>
-    </div>
-    </div>
-
-
-<!------------------------Updated Course services End -------->
-
+{% if result == '1' %}
+<div class="wrap" style="padding-top:1.5rem;">
+  <div class="alert alert-success mb-0" role="status">
+    Thank you — your application has been received. We'll call you back shortly.
+  </div>
 </div>
+{% endif %}
+
+<section class="hero">
+  <div class="wrap">
+    <div class="hero__center" style="padding-bottom:clamp(2.4rem,5vw,3.6rem);">
+      <span class="eyebrow">Courses &amp; Services</span>
+      <h1>Tuition and skill programmes in Redhills, Chennai</h1>
+      <p class="hero__lead">
+        Academic coaching from KG to Grade 12, tutorials for SSLC and 12th, and value-added
+        courses for children and adults — all under one roof.
+      </p>
+      <nav class="jump" aria-label="Jump to a course">
+        <a href="#tuition">Tuition</a>
+        <a href="#tutorial">Tutorial</a>
+        <a href="#spoken-english">Spoken English</a>
+        <a href="#executive-english">Executive / VIP English</a>
+        <a href="#abacus">Abacus</a>
+        <a href="#hindi">Hindi Pracharak</a>
+        <a href="#music">Music</a>
+        <a href="#handwriting">Handwriting</a>
+        <a href="#foundation">Reading &amp; Writing</a>
+        <a href="#phoneme">Phoneme</a>
+        <a href="{% url 'speech-therapy' %}">Speech Therapy</a>
+        {% if preschool_brand %}<a href="{% url 'preschool-home' %}">Preschool &amp; Daycare</a>{% endif %}
+      </nav>
+    </div>
+  </div>
+</section>
+
+<!-- ---------------------------------- Academics ---------------------------------- -->
+<section class="section section--white" id="academics">
+  <div class="wrap">
+    <div class="section__head">
+      <span class="eyebrow">Academics</span>
+      <h2>Tuition &amp; Tutorial</h2>
     </div>
 
+    <article class="course" id="tuition">
+      <div class="course__art"><img src="{% static 'img/courses/regclass.jpg' %}" alt="Tuition classes at Wisdom Coaching Centre" loading="lazy"></div>
+      <div class="course__body">
+        <span class="wcard__tag">KG &ndash; Grade 12</span>
+        <h2>Tuition</h2>
+        <p>Wisdom Coaching Centre is a trusted and result-oriented tuition centre in Redhills, Chennai, offering
+          academic coaching for students from KG to Grade 12. We support State Board, CBSE, ICSE, and IGCSE
+          curricula with a structured and syllabus-aligned approach. Our teaching focuses on strong conceptual
+          understanding rather than rote memorization, ensuring students develop clarity and confidence in every
+          subject.</p>
+        <p>With small batch sizes, we provide personalized attention tailored to each student’s learning style and
+          academic needs. Our faculty regularly assess performance, identify learning gaps, and implement targeted
+          strategies for continuous improvement. Systematic lesson planning, regular tests, revision cycles, and
+          progress tracking ensure consistent academic growth.</p>
+        <p>We maintain a disciplined and supportive learning environment led by experienced educators committed to
+          excellence. Parents trust us for our proven track record in improving scores and preparing students for board
+          examinations. At Wisdom Coaching Centre, we aim to build strong academic foundations and shape
+          students to be confident, capable, and future-ready.</p>
+      </div>
+    </article>
 
+    <article class="course" id="tutorial">
+      <div class="course__art"><img src="{% static 'img/courses/mocktest.jpg' %}" alt="Tutorial and revision tests" loading="lazy"></div>
+      <div class="course__body">
+        <span class="wcard__tag">SSLC &amp; 12th</span>
+        <h2>Tutorial</h2>
+        <p>Our Tutorial Program at Wisdom Coaching Centre is designed for students who wish to retake exams,
+          improve their grades, or strengthen their academic foundation after SSLC or Grade 12. We provide
+          structured mentoring, in-depth concept revision, and personalized remedial support to help students not just
+          pass, but excel. By addressing learning gaps and reinforcing key concepts, we help students regain
+          confidence and prepare for higher education and career growth.</p>
+        <p>Our approach goes beyond basic exam preparation, offering daily academic guidance, regular assessments, and
+          focused revision plans. With continuous internal tests and structured classes, students stay aligned with the
+          syllabus and consistently monitor their progress for SSLC, 12th, and other board examinations. With small
+          batch sizes, each student receives personalized attention tailored to their needs and learning pace.</p>
+        <p>Our concept-based teaching ensures long-term understanding and retention, while regular performance
+          tracking keeps students on the path to success. At Wisdom Coaching Centre, we focus on building strong
+          academic foundations, improving results, and shaping confident learners who are ready to face future
+          academic and career challenges.</p>
+      </div>
+    </article>
+  </div>
+</section>
 
-
-
-
-
-
-
-
-
-
-
-
-
-<!-------------- Admission Form ----------------
-    <div class="container-fluid">
-        <div class="row">
-            <div class="col" id="admission" style="padding: 3%;">
-                <h1 style="font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;"> APPLY ONLINE </h1>
-                <form action="{% url 'course' %}#admission" enctype="multipart/form-data" method="POST" class="admissionform">
-                    {% csrf_token %}
-                    
-                    <div
-                    {% if result == '1' %} 
-                        style="color: red;display: block;"
-                    {% else %}
-                        style="color: red;display: none;"
-                    {% endif %}
-                    >
-                        <b><i><h5> Data Submitted successfully for selected location </h5>
-                        <p style="color: rgb(0, 15, 61);">{{ data }}</p>
-                        </i></b>
-                    </div>
-                    
-                    <div class="form-group">
-                        <label for="Sname">Name: </label>
-                        <input type="input" name="Sname" class="form-control" id="Sname" placeholder="Student Name" required>
-                    </div>
-                    <div class="form-group">
-                        <label for="school">School: </label>
-                        <input type="input" name="school" class="form-control" id="school" placeholder="School Name" required>
-                    </div>
-                    <div class="form-group">
-                        <label for="contact">Number: </label>
-                        <input type="tel" name="contact" class="form-control" id="contact" placeholder="Contact Number" pattern="[0-9]{10}" required>
-                    </div>
-                    <label>Choose admission location:</label>
-                    <div class="form-group" style="margin-left: 5%;" >
-                        <input class="form-check-input" type="radio" name="location" id="Reddils" value="redhills" required >
-                        <label class="form-check-label" for="attendance">Wisdom @ Redhills</label><br>
-                        <input class="form-check-input" type="radio" name="location" id="Kanathur" value="kanathur" >
-                        <label class="form-check-label" for="attendance">Wisdom @ Kanathur</label>
-                    </div>
-                    <div class="form-group">
-                        <label for="Scourse">Course: </label>
-                        <select id="Scourse" name="Scourse" class="form-control">
-                            <option selected>Regular</option>
-                            <option>Spoken English</option>
-                            <option>Abacus</option>
-                            <option>Hindi Prachar Sabha</option>
-                            <option>Day Care</option>
-                        </select>
-                    </div>
-                    <div class="form-group">
-                        <label for="Sclass">Class: </label>
-                        <select id="Sclass" name="Sclass" class="form-control">
-                            <option selected>Choose</option>
-                            <option>KG</option>
-                            <option>I</option>
-                            <option>II</option>
-                            <option>III</option>
-                            <option>IV</option>
-                            <option>V</option>
-                            <option>VI</option>
-                            <option>VII</option>
-                            <option>VIII</option>
-                            <option>IX</option>
-                            <option>X</option>
-                            <option>XI</option>
-                            <option>XII</option>
-                        </select>
-                    </div>
-                    <div class="form-group">
-                        <label for="admit-mail">Email address</label>
-                        <input type="email" name="admit-mail" class="form-control" id="admit-mail" aria-describedby="emailHelp" placeholder="Enter email">
-                        <small id="emailHelp" class="form-text text-muted">We'll never share your email with anyone else.</small>
-                    </div>
-                    <center><button type="submit" class="btn btn-primary">Submit</button></center>
-                </form>
-            </div>
-        </div>
+<!-- ------------------------------ Value-added courses ------------------------------ -->
+<section class="section" id="vac">
+  <div class="wrap">
+    <div class="section__head">
+      <span class="eyebrow">Value-Added Courses</span>
+      <h2>Language, skills &amp; creativity</h2>
+      <p>Spoken English, Abacus, Hindi, Music, Handwriting and early literacy — for children and adults.</p>
     </div>
--->
-{% endblock %}
 
-{% block aditionaljs %}
-    <script>
-        function validate_contact(param1){
-            alert(document.getElementById(param1).value);
-        }
-    </script>
+    <article class="course" id="spoken-english">
+      <div class="course__art"><img src="{% static 'img/courses/valueaddedcourse.jpg' %}" alt="Spoken English class" loading="lazy"></div>
+      <div class="course__body">
+        <span class="wcard__tag">Students &middot; Homemakers &middot; Professionals</span>
+        <h2>Spoken English</h2>
+        <p>Our Spoken English Program at Wisdom Coaching Centre is led by Prof. D. Ebinezer, a highly experienced
+          educator with over 10 years of expertise in training students, homemakers, and professionals. Designed to
+          build confidence, communication skills, and real-world fluency, the program focuses on practical learning
+          through interactive sessions, daily conversation practice, and activity-based teaching methods.</p>
+        <p>Students develop strong spoken skills by improving vocabulary, pronunciation, accent, and articulation,
+          while also gaining confidence in public speaking and presentations. The course emphasizes applying grammar
+          in real-life conversations rather than memorization, helping learners communicate naturally and effectively
+          in academic, professional, and social settings. With personalized guidance, structured practice, and
+          confidence-building techniques, our program ensures measurable improvement and long-lasting
+          communication skills, making learners fluent, expressive, and future-ready.</p>
+      </div>
+    </article>
+
+    <article class="course" id="executive-english">
+      <div class="course__art" aria-hidden="true">💼</div>
+      <div class="course__body">
+        <span class="wcard__tag">Leaders &middot; Entrepreneurs &middot; Executives</span>
+        <h2>Executive / VIP Spoken English</h2>
+        <p>Our Executive / VIP Spoken English Program at Wisdom Coaching Centre is a premium, personalized
+          coaching initiative led by Prof. D. Ebinezer, designed specifically for business leaders, entrepreneurs, and
+          working professionals. This advanced program focuses on strategic business communication, corporate
+          etiquette, and building a strong global professional presence.</p>
+        <p>Participants gain expertise in Business English, including writing professional emails, reports, and
+          presentations, while also developing the confidence to lead meetings, negotiate effectively, and interact
+          with clients with authority. The training emphasizes executive public speaking, leadership communication,
+          and influence-building skills essential for high-level professional environments.</p>
+        <p>With one-on-one mentoring, flexible scheduling, and result-oriented guidance, learners experience
+          measurable improvement in confidence, communication clarity, and leadership presence. At Wisdom, we go
+          beyond teaching English—we empower professionals to communicate with authority, excel in their careers,
+          and succeed in global business environments.</p>
+      </div>
+    </article>
+
+    <article class="course" id="abacus">
+      <div class="course__art"><img src="{% static 'img/courses/abacus.jpg' %}" alt="Abacus training" loading="lazy"></div>
+      <div class="course__body">
+        <span class="wcard__tag">Mental Math</span>
+        <h2>Abacus Training</h2>
+        <p>Our Abacus and Mental Math Program at Wisdom Coaching Centre is designed to enhance children’s
+          cognitive abilities, mental agility, and academic confidence through a structured and level-based learning
+          approach. Students gradually develop strong arithmetic skills while improving focus, memory, and
+          analytical thinking. Beyond basic calculations, children learn to visualize numbers, perform complex
+          mental math with speed and accuracy, and build a solid foundation for lifelong mathematical confidence.</p>
+        <p>The program helps improve mental calculation speed, strengthens memory and concentration, and sharpens
+          problem-solving and logical reasoning skills from an early age. With a step-by-step curriculum and
+          continuous progress tracking, students gain confidence in handling numbers and complex mathematical
+          concepts. At Wisdom Coaching Centre, we combine interactive teaching methods, practical exercises, and
+          consistent monitoring to ensure every child achieves measurable growth and becomes confident, capable,
+          and future-ready in mathematics.</p>
+      </div>
+    </article>
+
+    <article class="course" id="hindi">
+      <div class="course__art"><img src="{% static 'img/courses/hindi.jpg' %}" alt="Hindi Pracharak course" loading="lazy"></div>
+      <div class="course__body">
+        <span class="wcard__tag">6-month certified course</span>
+        <h2>Hindi Pracharak</h2>
+        <p>Our Hindi Pracharak Program at Wisdom Coaching Centre is a structured 6-month certified course designed
+          to help students, aspirants, and professionals achieve complete Hindi language mastery. The program
+          focuses on reading, writing, grammar, and communication skills, ensuring learners develop fluency,
+          accuracy, and confidence in both academic and practical usage. It also prepares students for Prachar Sabha
+          Board examinations with step-by-step guidance, including exam registration, practice sessions, and
+          assessment techniques.</p>
+        <p>With a comprehensive and exam-oriented curriculum, learners benefit from interactive classroom sessions,
+          practical exercises, and real-life communication practice. Small batch sizes ensure personalized attention,
+          while continuous evaluation and feedback help track progress effectively. The certification gained through
+          this program adds significant value for academic growth, competitive exams, and government job
+          opportunities.</p>
+        <p>At Wisdom Coaching Centre, we focus not only on certification but also on building strong, practical
+          language skills. Our program empowers learners with long-term communication abilities, helping them
+          succeed in academics, professional environments, and everyday interactions with confidence and clarity.</p>
+      </div>
+    </article>
+
+    <article class="course" id="music">
+      <div class="course__art" aria-hidden="true">🎵</div>
+      <div class="course__body">
+        <span class="wcard__tag">Vocal &middot; Instrumental &middot; Stage</span>
+        <h2>Music</h2>
+        <p>Our Music Course at Wisdom Coaching Centre is designed to nurture creativity, discipline, and confidence
+          in children and young learners through a balanced blend of vocal, instrumental, and performance-based
+          training. The program focuses on both music theory and practical application, including singing, basic
+          instruments, rhythm exercises, and stage practice, enabling students to express themselves artistically while
+          enhancing cognitive and emotional skills.</p>
+        <p>Students gain valuable exposure to stage performance, helping them build confidence, audience
+          engagement skills, and strong self-expression. The program encourages creativity and imagination while
+          also developing discipline, focus, and consistency through regular practice. With guidance from
+          experienced instructors and a supportive learning environment, each student receives personalized attention
+          to grow their unique talents.</p>
+        <p>At Wisdom Coaching Centre, we believe music is a powerful tool for holistic development. Our program
+          not only enhances creativity and confidence but also strengthens memory, emotional intelligence, and
+          communication skills, shaping students into well-rounded individuals ready to excel in academics and
+          beyond.</p>
+      </div>
+    </article>
+
+    <article class="course" id="handwriting">
+      <div class="course__art" aria-hidden="true">✍️</div>
+      <div class="course__body">
+        <span class="wcard__tag">Visible results</span>
+        <h2>Handwriting</h2>
+        <p>Our Handwriting Improvement Program at Wisdom Coaching Centre is designed to help students develop
+          neat, legible, and confident writing through structured and guided practice. Recognizing the importance of
+          clear handwriting in academic performance and presentation, the program focuses on refining letter
+          formation, spacing, alignment, sizing, and overall writing style. Through carefully designed worksheets,
+          posture correction, grip guidance, and consistent exercises, students gradually transform their handwriting
+          into clear, consistent, and well-presented script.</p>
+        <p>With a personalized approach, we identify each student’s specific handwriting challenges and provide
+          targeted correction to ensure steady improvement. The program delivers visible results within a short
+          period, enhancing writing speed, clarity, and overall presentation. As students improve, they gain better
+          focus, fine motor coordination, and confidence in their written work.</p>
+        <p>We believe handwriting reflects discipline and attention to detail. Our result-oriented training not only
+          improves handwriting but also boosts academic performance, confidence, and long-term learning habits.</p>
+      </div>
+    </article>
+
+    <article class="course" id="foundation">
+      <div class="course__art" aria-hidden="true">📖</div>
+      <div class="course__body">
+        <span class="wcard__tag">Early literacy</span>
+        <h2>Wisdom Foundation – Reading &amp; Writing for Beginners</h2>
+        <p>Our Wisdom Foundation Program at Wisdom Coaching Centre is specially designed to build a strong
+          literacy base for young learners during their early academic years. Using a structured phonics-based
+          approach, the program helps children understand letter sounds, blending, word formation, reading fluency,
+          and guided writing skills. Instead of rote memorization, we focus on developing a clear connection between
+          sounds and letters, enabling children to read independently and confidently.</p>
+        <p>Through interactive activities, storytelling, sound recognition, and structured writing practice, students
+          gradually progress from identifying letters to forming words, sentences, and meaningful expressions. This
+          systematic approach improves reading fluency, pronunciation, vocabulary, and comprehension while also
+          strengthening spelling and sentence construction.</p>
+        <p>We focus on building strong foundational skills that support overall academic success. Our program not
+          only enhances reading and writing abilities but also boosts confidence, classroom participation, and a
+          lifelong love for learning, preparing children for higher grades with clarity and confidence.</p>
+      </div>
+    </article>
+
+    <article class="course" id="phoneme">
+      <div class="course__art" aria-hidden="true">🔤</div>
+      <div class="course__body">
+        <span class="wcard__tag">Phonics</span>
+        <h2>Phoneme</h2>
+        <p>Our phoneme program in Redhills is designed to strengthen sound recognition, pronunciation clarity, and
+          early reading fluency. Through structured phonics training, children learn to identify letter sounds, blend
+          words accurately, and develop confident speech. This program forms the backbone of strong
+          communication and literacy skills. Families looking for phonics classes near Redhills choose Wisdom
+          Coaching Centre for its proven, child-friendly learning methods.</p>
+        <h3>Why Select Us?</h3>
+        <p>Our phoneme training strengthens pronunciation and early reading skills through proven phonics methods.
+          Children develop strong sound recognition and word blending ability. Parents choose us because early
+          literacy improvement leads to long-term academic success.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ------------------------------ Related services ------------------------------ -->
+<section class="section section--white">
+  <div class="wrap">
+    <div class="brand-promo">
+      <span class="brand-promo__mark" aria-hidden="true">🗣️</span>
+      <div>
+        <span class="eyebrow">Also at Wisdom</span>
+        <h3>Speech Therapy for Children</h3>
+        <p>Help with articulation, stammering, delayed speech and language delays — with personalized
+           assessment and tracked progress.</p>
+      </div>
+      <a class="wbtn wbtn--navy" href="{% url 'speech-therapy' %}">Learn more</a>
+    </div>
+    {% if preschool_brand %}
+    <div class="brand-promo" style="margin-top:1.4rem;">
+      <span class="brand-promo__mark" aria-hidden="true">
+        {% if preschool_brand.logo %}<img src="{{ preschool_brand.logo.url }}" alt="">{% else %}🐼{% endif %}
+      </span>
+      <div>
+        <span class="eyebrow">Preschool &amp; Daycare</span>
+        <h3>{{ preschool_brand.name }}</h3>
+        <p>Play Group, Nursery, Junior KG, Senior KG and Day Care for ages 2 to 6.</p>
+      </div>
+      <a class="wbtn wbtn--amber" href="{% url 'preschool-home' %}">Visit {{ preschool_brand.short_name }}</a>
+    </div>
+    {% endif %}
+  </div>
+</section>
+
+<section class="section section--navy">
+  <div class="wrap section__head" style="margin-bottom:0;">
+    <span class="eyebrow">Admissions open</span>
+    <h2>Find the right programme</h2>
+    <p>Apply online in a minute, and we'll call you back to talk it through.</p>
+    <div class="hero__actions" style="justify-content:center;">
+      <a class="wbtn wbtn--primary" href="#admission" onclick="admisionpop()">Apply Online</a>
+    </div>
+  </div>
+</section>
+
 {% endblock %}
