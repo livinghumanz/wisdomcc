@@ -278,7 +278,7 @@
     {% if preschool_brand %}
     <div class="brand-promo" style="margin-top:1.4rem;">
       <span class="brand-promo__mark" aria-hidden="true">
-        {% if preschool_brand.logo %}<img src="{{ preschool_brand.logo.url }}" alt="">{% else %}🐼{% endif %}
+        {% if preschool_brand.logo %}<img src="{{ preschool_brand.logo.url }}" alt="">{% else %}<img src="{% static 'img/brand/preschool-logo-round-96.png' %}" alt="">{% endif %}
       </span>
       <div>
         <span class="eyebrow">Preschool &amp; Daycare</span>

@@ -68,7 +68,7 @@
 
         <span class="choice__top">
           <span class="choice__logo">
-            {% if preschool_brand.logo %}<img src="{{ preschool_brand.logo.url }}" alt="">{% else %}🐼{% endif %}
+            {% if preschool_brand.logo %}<img src="{{ preschool_brand.logo.url }}" alt="">{% else %}<img src="{% static 'img/brand/preschool-logo-round-96.png' %}" alt="">{% endif %}
           </span>
           <span>
             <span class="choice__kicker">Early Years</span>
@@ -242,7 +242,7 @@
   <div class="wrap">
     <div class="brand-promo">
       <span class="brand-promo__mark" aria-hidden="true">
-        {% if preschool_brand.logo %}<img src="{{ preschool_brand.logo.url }}" alt="">{% else %}🐼{% endif %}
+        {% if preschool_brand.logo %}<img src="{{ preschool_brand.logo.url }}" alt="">{% else %}<img src="{% static 'img/brand/preschool-logo-round-96.png' %}" alt="">{% endif %}
       </span>
       <div>
         <span class="eyebrow">Also part of the group</span>

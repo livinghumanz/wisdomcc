@@ -1,4 +1,5 @@
 {% extends 'institutions/preschool_base.html' %}
+{% load static %}
 
 {% block title %}{{ brand.name }} — Preschool, Playschool & Daycare in Redhills, Chennai{% endblock %}
 {% block description %}{{ brand.short_name }}: Play Group, Nursery, Junior KG, Senior KG and Day Care for ages 2 to 6 in Redhills, Chennai. Play-based learning in a safe, caring campus. Admissions open.{% endblock %}
@@ -18,15 +19,11 @@
       </div>
     </div>
     <div class="hero__art">
-      <div class="hero__disc">
-        <div class="hero__disc-inner">
-          {% if brand.logo %}
-            <img src="{{ brand.logo.url }}" alt="{{ brand.name }} logo">
-          {% else %}
-            <span class="hero__disc-placeholder">🐼<span>Logo goes here</span></span>
-          {% endif %}
-        </div>
-      </div>
+      {% if brand.logo %}
+        <img class="hero__logo" src="{{ brand.logo.url }}" alt="{{ brand.name }} logo">
+      {% else %}
+        <img class="hero__logo" src="{% static 'img/brand/preschool-logo-round.png' %}" alt="{{ brand.name }} logo">
+      {% endif %}
     </div>
   </div>
 </section>

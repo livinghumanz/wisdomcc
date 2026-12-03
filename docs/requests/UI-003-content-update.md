@@ -40,3 +40,16 @@ Apply-Online course list now matches the new course list (plus "Preschool"/"Adul
 
 Also fixed on request: London Kids header — the menu overflowed under the Admissions Open button
 after Day Care was added, and a `.preschool a` rule turned button text blue on pink (pre-existing).
+
+## Preschool logos (2026-12-03)
+
+Client supplied two "Wisdom Kids International Preschool" logos. Decision: **brand name stays
+"London Kids International Preschool"**; only the logo images change. The Wisdom Coaching Centre
+logo is unchanged everywhere.
+
+- `static/img/brand/preschool-logo-round.png` (circle-cropped, transparent) — preschool hero
+- `static/img/brand/preschool-logo-round-96.png` — preschool header, home-page brand card, cross-promo panels
+- `static/img/brand/preschool-logo-wide.jpg` (black background, as supplied) — preschool footer
+- `static/img/brand/preschool-favicon.png` — preschool browser tab icon
+
+These are static fallbacks; a logo uploaded to the Brand in admin still takes precedence.

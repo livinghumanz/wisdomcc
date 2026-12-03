@@ -5,11 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{% block title %}{{ brand.name }}{% endblock %}</title>
 <meta name="description" content="{% block description %}{{ brand.name }}{% if brand.descriptor %} ({{ brand.descriptor }}){% endif %}. Preschool, playschool and daycare in Redhills, Chennai.{% endblock %}">
-<link rel="icon" href="{% static 'img/home_slider/Wisdom-logo.ico' %}" type="image/x-icon">
+<link rel="icon" href="{% static 'img/brand/preschool-favicon.png' %}" type="image/png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="{% static 'css/preschool.css' %}?v=2">
+<link rel="stylesheet" href="{% static 'css/preschool.css' %}?v=3">
 {% block extra_head %}{% endblock %}
 </head>
 <body class="preschool">
@@ -21,7 +21,7 @@
       {% if brand.logo %}
         <img src="{{ brand.logo.url }}" alt="{{ brand.name }} logo">
       {% else %}
-        <span class="brandmark__fallback" aria-hidden="true">🐼</span>
+        <img src="{% static 'img/brand/preschool-logo-round-96.png' %}" alt="{{ brand.name }} logo">
       {% endif %}
       <span class="brandmark__text">
         <span class="brandmark__name">{{ brand.short_name }}</span>
@@ -51,6 +51,7 @@
   <div class="wrap">
     <div class="footer-grid">
       <div>
+        <img class="footer-logo" src="{% static 'img/brand/preschool-logo-wide.jpg' %}" alt="{{ brand.name }} logo" loading="lazy">
         <h3>{{ brand.name }}</h3>
         {% if brand.descriptor %}<p>{{ brand.descriptor }}</p>{% endif %}
         {% if brand.tagline %}<p><em>&ldquo;{{ brand.tagline }}&rdquo;</em></p>{% endif %}
