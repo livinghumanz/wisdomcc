@@ -53,3 +53,11 @@ logo is unchanged everywhere.
 - `static/img/brand/preschool-favicon.png` — preschool browser tab icon
 
 These are static fallbacks; a logo uploaded to the Brand in admin still takes precedence.
+
+## Rename to Wisdom Kids (2026-12-23)
+
+Client asked for every "London Kids" on the site to read "Wisdom Kids" — now matches the logos.
+Migration `0010_rename_wisdom_kids` renames the brand, heading, about/intro, admissions note,
+"Why Choose" section, branch name and Dency's bio. The two "in collaboration with London Kids
+Preschool" sentences were reworded/removed rather than renamed. Email
+info.londonkidsredhills@gmail.com and the Instagram URL are real accounts and were left as is.
